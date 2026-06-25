@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import { Sidebar } from './components/layout/Sidebar';
 import { MobileNav } from './components/layout/MobileNav';
 import Dashboard from './pages/Dashboard';
@@ -10,7 +10,7 @@ import SustainabilityAnalytics from './pages/SustainabilityAnalytics';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div className="flex min-h-screen bg-[#030712]">
         {/* Desktop sidebar */}
         <Sidebar />
@@ -29,6 +29,6 @@ export default function App() {
         {/* Mobile bottom nav */}
         <MobileNav />
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
